@@ -31,7 +31,7 @@
 * Find 'Micro nutrients'
 * Edit content accordingly
 
-## Reviews
+## Reviews
 
 * Apps -> REVIEWS.io
 
