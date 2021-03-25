@@ -1,37 +1,37 @@
 ...
 
-# Product highlights
+## Product highlights
 
 ...
 
-# Add to cart
+## Add to cart
 
 ...
 
-# Check your sprayer
+## Check your sprayer
 
 ...
 
-# Facts
+## Facts
 
 ...
 
-# Bottle viewer
+## Bottle viewer
 
 ...
 
-# Nutrients
+## Nutrients
 
 ...
 
-# Reviews
+## Reviews
 
 ...
 
-# FAQs
+## FAQs
 
 ...
 
-# Sustainability
+## Sustainability
 
 ...
